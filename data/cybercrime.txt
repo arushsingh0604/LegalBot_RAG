@@ -1,0 +1,327 @@
+CYBER CRIME AND ONLINE FRAUD IN INDIA
+
+OVERVIEW
+
+Cyber crime refers to criminal activities carried out using computers, mobile phones, the internet, or digital communication systems. With the rapid growth of online banking, UPI payments, e-commerce, and social media, cyber crimes have become increasingly common.
+
+The Information Technology Act, 2000, along with relevant provisions of the Bharatiya Nyaya Sanhita (BNS), provides legal protection against various cyber offences.
+
+The Government of India has established the National Cyber Crime Reporting Portal and Cyber Helpline 1930 to assist victims.
+
+--------------------------------------------------
+
+COMMON TYPES OF CYBER CRIMES
+
+Some of the most common cyber crimes include:
+
+• UPI Fraud
+• OTP Fraud
+• Phishing Emails
+• Fake Banking Calls
+• Identity Theft
+• Social Media Account Hacking
+• Online Shopping Fraud
+• Fake Investment Schemes
+• QR Code Fraud
+• Credit Card Fraud
+• Debit Card Fraud
+• SIM Swap Fraud
+• Ransomware Attacks
+• Data Theft
+• Cryptocurrency Scams
+• Cyber Stalking
+• Online Blackmail
+• Sextortion
+• Fake Job Scams
+
+--------------------------------------------------
+
+UPI FRAUD
+
+UPI fraud usually occurs when criminals trick users into:
+
+• Sharing OTPs
+• Sharing UPI PINs
+• Approving fake payment requests
+• Scanning fraudulent QR codes
+• Installing malicious applications
+
+Never share:
+
+• OTP
+• UPI PIN
+• Debit Card PIN
+• CVV
+• Internet Banking Password
+
+Banks never ask for these details.
+
+--------------------------------------------------
+
+PHISHING
+
+Phishing involves fake emails, SMS messages, or websites designed to steal personal information.
+
+Common signs include:
+
+• Fake bank websites
+• Urgent account suspension messages
+• Suspicious links
+• Poor spelling
+• Unknown email addresses
+
+Always verify website URLs before entering personal information.
+
+--------------------------------------------------
+
+QR CODE FRAUD
+
+Scanning a QR code generally sends money rather than receiving it if used in fraudulent payment requests.
+
+Never scan QR codes sent by strangers for receiving money.
+
+--------------------------------------------------
+
+SOCIAL MEDIA FRAUD
+
+Cyber criminals may:
+
+• Hack accounts
+• Impersonate friends
+• Demand money
+• Share fake investment opportunities
+• Spread malware through links
+
+Enable Two-Factor Authentication (2FA) whenever possible.
+
+--------------------------------------------------
+
+ONLINE SHOPPING FRAUD
+
+Fraudsters may:
+
+• Create fake shopping websites
+• Sell counterfeit products
+• Take payment without delivery
+• Offer unrealistic discounts
+
+Before purchasing:
+
+• Verify seller ratings.
+• Read reviews.
+• Use trusted websites.
+• Avoid advance payments to unknown sellers.
+
+--------------------------------------------------
+
+CYBER STALKING
+
+Cyber stalking includes:
+
+• Repeated unwanted messages
+• Online harassment
+• Fake profiles
+• Threats
+• Continuous monitoring
+
+Victims should preserve evidence and report the incident immediately.
+
+--------------------------------------------------
+
+SEXTORTION
+
+Sextortion involves threatening to publish private images or videos unless money is paid.
+
+If this happens:
+
+• Do not panic.
+• Do not pay money.
+• Preserve evidence.
+• Report immediately.
+
+--------------------------------------------------
+
+IMMEDIATE STEPS AFTER CYBER FRAUD
+
+Step 1
+
+Call the National Cyber Crime Helpline:
+
+1930
+
+This should be done immediately.
+
+The first few hours are extremely important for increasing the chances of recovering money.
+
+--------------------------------------------------
+
+Step 2
+
+Inform your bank immediately.
+
+Request:
+
+• Freeze transactions
+• Block your debit card
+• Block internet banking if necessary
+
+--------------------------------------------------
+
+Step 3
+
+Preserve evidence.
+
+Important evidence includes:
+
+• Screenshots
+• Bank statements
+• Transaction IDs
+• UPI Reference Numbers
+• Chat messages
+• Emails
+• Phone numbers
+• Website links
+• Payment receipts
+
+--------------------------------------------------
+
+Step 4
+
+File a complaint through the National Cyber Crime Reporting Portal.
+
+Official Website:
+
+https://cybercrime.gov.in
+
+--------------------------------------------------
+
+IDENTITY THEFT
+
+Identity theft occurs when someone illegally uses another person's:
+
+• Aadhaar details
+• PAN details
+• Bank information
+• Credit card information
+• Mobile number
+• Email account
+
+Victims should immediately notify banks and concerned authorities.
+
+--------------------------------------------------
+
+SAFE ONLINE PRACTICES
+
+Always:
+
+• Use strong passwords.
+• Enable Two-Factor Authentication.
+• Keep software updated.
+• Avoid clicking unknown links.
+• Verify website addresses.
+• Never share OTPs.
+• Never share banking PINs.
+• Download apps only from trusted sources.
+
+--------------------------------------------------
+
+IMPORTANT DOCUMENTS TO KEEP
+
+If you become a victim, preserve:
+
+• FIR copy (if filed)
+• Complaint number
+• Transaction details
+• Bank statements
+• Screenshots
+• Emails
+• SMS messages
+• Call recordings (if available)
+• Chat history
+• Device logs where possible
+
+--------------------------------------------------
+
+AUTHORITIES AND HELPLINES
+
+National Cyber Crime Helpline:
+1930
+
+Emergency:
+112
+
+National Cyber Crime Reporting Portal:
+https://cybercrime.gov.in
+
+--------------------------------------------------
+
+FREQUENTLY ASKED QUESTIONS
+
+Q. Can stolen money be recovered?
+
+Recovery depends on the facts of the case and how quickly the fraud is reported. Immediate reporting improves the chances of recovery.
+
+Q. Should I report small frauds?
+
+Yes. Every cyber crime should be reported.
+
+Q. Can fake social media accounts be reported?
+
+Yes. Report them to both the platform and the Cyber Crime Portal.
+
+Q. Is sharing OTP safe?
+
+No. OTPs should never be shared with anyone.
+
+--------------------------------------------------
+
+IMPORTANT NOTES
+
+• Never install unknown applications.
+• Never trust callers claiming to be bank officials without verification.
+• Always verify payment requests.
+• Be cautious of investment schemes promising guaranteed high returns.
+• Use secure internet connections for financial transactions.
+
+--------------------------------------------------
+
+REAL-LIFE SCENARIOS
+
+Scenario 1
+A victim received a fake bank call requesting an OTP. After sharing the OTP, money was transferred from the bank account. The victim should immediately call 1930, inform the bank, and report the incident through the National Cyber Crime Reporting Portal.
+
+Scenario 2
+Someone created a fake social media account using another person's photographs. The victim should report the profile to the platform, preserve screenshots, and submit a complaint through the Cyber Crime Portal.
+
+--------------------------------------------------
+
+COMMON MISTAKES
+
+• Sharing OTPs.
+• Sharing UPI PIN.
+• Clicking unknown links.
+• Downloading unknown applications.
+• Ignoring suspicious transactions.
+
+--------------------------------------------------
+
+PRACTICAL TIPS
+
+• Enable Two-Factor Authentication.
+• Regularly update passwords.
+• Use trusted banking applications.
+• Verify website URLs before entering personal information.
+
+--------------------------------------------------
+
+OFFICIAL GOVERNMENT PORTALS
+
+National Cyber Crime Reporting Portal
+https://cybercrime.gov.in
+
+Indian Computer Emergency Response Team
+https://www.cert-in.org.in
+
+DISCLAIMER
+
+This information is intended for general legal awareness only and should not be treated as professional legal advice. Individual cases may require consultation with law enforcement authorities or a qualified legal professional.

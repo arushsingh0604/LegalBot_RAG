@@ -1,0 +1,142 @@
+LEGALBOT EVALUATION SET
+Language: English
+
+==============================
+CONSUMER PROTECTION
+==============================
+
+Q1. I bought a mobile phone online and it stopped working within a week. What are my legal rights?
+
+Q2. An e-commerce company refuses to refund my money for a defective product. What should I do?
+
+Q3. A restaurant charged more than the printed MRP for bottled water. Is this legal?
+
+Q4. I received a damaged product and the seller is not responding. How can I file a complaint?
+
+Q5. What documents should I keep before filing a consumer complaint?
+
+==============================
+CYBER CRIME
+==============================
+
+Q6. Someone hacked my UPI account and transferred money. What should I do immediately?
+
+Q7. I shared my OTP with a fraudster and lost money. What legal steps should I take?
+
+Q8. A fake social media account has been created using my photographs. How can I report it?
+
+Q9. I received a phishing email asking for my banking details. What should I do?
+
+Q10. Where can I officially report cyber crime in India?
+
+==============================
+PROPERTY LAW
+==============================
+
+Q11. What documents should I verify before purchasing a property?
+
+Q12. How can I check whether a property has any legal disputes?
+
+Q13. My builder has delayed possession of my apartment. What are my rights?
+
+Q14. Is it necessary to verify RERA registration before buying a flat?
+
+Q15. What is an Encumbrance Certificate and why is it important?
+
+==============================
+FAMILY LAW
+==============================
+
+Q16. What is the procedure for filing a mutual consent divorce?
+
+Q17. How is child custody decided after divorce?
+
+Q18. Can family disputes be resolved through mediation?
+
+Q19. What documents are required for filing a divorce petition?
+
+Q20. What legal rights does a spouse have after separation?
+
+==============================
+EMPLOYMENT LAW
+==============================
+
+Q21. My employer has not paid my salary for three months. What should I do?
+
+Q22. What should I do if I am wrongfully terminated from my job?
+
+Q23. Can an employer force an employee to resign?
+
+Q24. What documents should I preserve in an employment dispute?
+
+Q25. Where can I report workplace harassment?
+
+==============================
+POLICE & FIR
+==============================
+
+Q26. How can I file an FIR at the nearest police station?
+
+Q27. What should I do if the police refuse to register my FIR?
+
+Q28. What information should an FIR contain?
+
+Q29. Can I obtain a copy of my FIR?
+
+Q30. What documents should I carry while filing an FIR?
+
+==============================
+WOMEN & CHILD SAFETY
+==============================
+
+Q31. What legal help is available for victims of domestic violence?
+
+Q32. How can I report workplace sexual harassment?
+
+Q33. What should I do if someone is stalking me online?
+
+Q34. Which helpline numbers should women know in emergencies?
+
+Q35. Where can I report child abuse?
+
+==============================
+SENIOR CITIZENS
+==============================
+
+Q36. What legal rights protect senior citizens in India?
+
+Q37. How can a senior citizen claim maintenance from family members?
+
+Q38. What should elderly people do if they experience financial fraud?
+
+Q39. Are there government welfare schemes for senior citizens?
+
+Q40. Where can senior citizens seek legal assistance?
+
+==============================
+RTI
+==============================
+
+Q41. How do I file an RTI application?
+
+Q42. What information can I request under the RTI Act?
+
+Q43. Which authority receives RTI applications?
+
+Q44. What documents should be attached with an RTI application?
+
+Q45. Can I seek information about government spending through RTI?
+
+==============================
+MSME
+==============================
+
+Q46. How do I register my business as an MSME?
+
+Q47. What are the benefits of Udyam Registration?
+
+Q48. Which government portal is used for MSME registration?
+
+Q49. What documents are required for MSME registration?
+
+Q50. What should an MSME do if payments from customers are delayed?
